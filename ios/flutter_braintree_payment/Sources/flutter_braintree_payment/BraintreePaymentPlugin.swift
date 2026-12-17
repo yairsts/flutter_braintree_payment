@@ -1,4 +1,11 @@
+// CocoaPods ships the SDK as one module, Swift Package Manager as one per product.
+#if canImport(Braintree)
 import Braintree
+#else
+import BraintreeCore
+import BraintreePayPal
+import BraintreeVenmo
+#endif
 import Flutter
 import UIKit
 
