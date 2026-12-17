@@ -13,8 +13,9 @@ A new Flutter plugin project.
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Your Company' => 'email@example.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'flutter_braintree_payment/Sources/flutter_braintree_payment/**/*'
   s.dependency 'Flutter'
+  # Same version as in flutter_braintree_payment/Package.swift: change both.
   s.dependency 'Braintree/Venmo', '6.30.0'
   s.dependency 'Braintree', '6.30.0'
 
